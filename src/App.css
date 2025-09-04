@@ -1,0 +1,7 @@
+li.complete-todo{
+  text-decoration: line-through !important;
+  color:black !important;
+  background-color: yellow !important;
+
+
+}
